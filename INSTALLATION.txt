@@ -1,0 +1,138 @@
+# 🚀 First Time Setup
+
+## Step 1 – Install Python (Required)
+
+Download and install **Python 3.11.3 (64-bit)** from:
+
+https://www.python.org/downloads/release/python-3113/
+
+**Important:**
+
+* ✔ Install the **64-bit** version only.
+* ✔ While installing Python, make sure **"Add Python to PATH"** is checked.
+* ✔ Click **Install Now**.
+
+---
+
+## Step 2 – Extract the Project
+
+Extract the ZIP file to any folder on your computer.
+
+Example:
+
+```
+D:\AI Virtual Mouse
+```
+
+---
+
+## Step 3 – Open the Project
+
+Open the project folder in **Visual Studio Code**.
+
+---
+
+## Step 4 – Open the Terminal
+
+In VS Code:
+
+Press **Ctrl + `** (backtick) to open the integrated terminal.
+
+OR
+
+Open **Command Prompt (CMD)** inside the project folder.
+
+---
+
+## Step 5 – Create a Virtual Environment
+
+Type:
+
+```bash
+python -m venv venv
+```
+
+Press **Enter**.
+
+---
+
+## Step 6 – Activate the Virtual Environment
+
+Type:
+
+```bash
+venv\Scripts\activate
+```
+
+Press **Enter**.
+
+If activated successfully, the terminal will look similar to:
+
+```
+(venv) D:\AI Virtual Mouse>
+```
+
+---
+
+## Step 7 – Upgrade pip
+
+Type:
+
+```bash
+python -m pip install --upgrade pip
+```
+
+Wait until the upgrade is completed.
+
+---
+
+## Step 8 – Install Required Libraries
+
+Make sure the file **requirements.txt** is present inside the project folder.
+
+Then type:
+
+```bash
+pip install -r requirements.txt
+```
+
+Wait until all required libraries are installed successfully.
+
+---
+
+## Step 9 – Run the Project
+
+Type:
+
+```bash
+python main.py
+```
+
+The webcam will open automatically and the **AI Virtual Mouse** will start.
+
+---
+
+## Step 10 – How to Use
+
+The gesture instructions are available in the file:
+
+```
+HOW TO USE.txt
+```
+
+Open this file to learn all supported hand gestures and their functions before using the application.
+
+---
+
+# 📌 Notes
+
+* Use **Python 3.11.3 (64-bit)** only.
+* Do **not** use Python 3.12 or Python 3.13.
+* Keep the webcam enabled.
+* Use the project in a well-lit environment.
+* Activate the virtual environment every time before running the project.
+* If you open a new terminal, activate the virtual environment again using:
+
+```bash
+venv\Scripts\activate
+```

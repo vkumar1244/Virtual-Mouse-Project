@@ -1,0 +1,88 @@
+# ✋ How to Use
+
+Keep these points in mind
+
+        - Use your **RIGHT HAND**.
+        - Show your **PALM** towards the webcam.
+        - Keep your hand about **25–40 cm** away from the camera.
+        - Use the project in a well-lit room.
+        - Perform gestures slowly and steadily.
+        - Wait for about **0.5 seconds** before toggling Drag Mode.
+        - Keep your hand inside the purple detection box for the best accuracy.
+
+
+
+# 🎯 Hand Gestures
+
+        Thumb + Index Finger
+
+                **Gesture:** Raise only the Index Finger.
+
+                **Action:** Move the Mouse Cursor.
+
+
+
+        Thumb + Index + Middle Finger
+
+                **Gesture:** Raise the Index and Middle Fingers and touch both fingertips.
+
+                **Action:** Left Click.
+
+
+
+        Thumb + Index + Middle + Ring Finger
+
+                **Gesture:** Raise the Index, Middle and Ring Fingers.
+
+                **Action:** Right Click.
+
+
+
+        Thumb + All Fingers
+
+                **Gesture:** Open all fingers.
+
+                **Action:** Double Click.
+
+
+
+        Thumb + Ring + Pinky
+
+                **Gesture:** Raise only the Ring Finger and Pinky Finger.
+
+                **Action:** Scroll Up.
+
+
+
+        Thumb + Middle + Ring + Pinky
+
+                **Gesture:** Raise the Middle, Ring and Pinky Fingers.
+
+                **Action:** Scroll Down.
+
+
+
+        Thumb + Ring Finger
+
+                **Gesture:** Raise the Thumb and Ring Finger.
+
+                **Action:** Toggle Drag Mode.
+
+
+
+# 🖱️ Drag & Drop
+
+        Step 1:
+                Show **Thumb + Ring Finger** once to start Drag Mode.
+
+        Step 2:
+                Switch to **Index Finger** and move your hand to drag the selected object.
+
+        Step 3:
+                Show **Thumb + Ring Finger** again to release (Drop) the object.
+
+
+
+# Exit the Application
+
+Press the **Q** key on the keyboard to close the program.
